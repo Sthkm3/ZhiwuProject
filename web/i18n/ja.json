@@ -1,5 +1,9 @@
 {
   "lang.label": "言語",
+  "search.label": "UID で検索",
+  "search.placeholder": "UID を入力",
+  "search.invalid": "1〜8 桁の数字で UID を入力してください",
+  "oss.label": "ソースコード",
   "menu": "メニュー",
   "auth.heading": "ログイン / 登録",
   "auth.hint": "メールアドレスに認証コードを送ります。初回ログイン時にアカウントが作成されます。",

@@ -1,5 +1,9 @@
 {
   "lang.label": "Language",
+  "search.label": "Search by UID",
+  "search.placeholder": "Enter UID",
+  "search.invalid": "Enter a UID of 1–8 digits",
+  "oss.label": "Source code",
   "menu": "Menu",
   "auth.heading": "Log in / Sign up",
   "auth.hint": "We'll email you a code. Your account is created the first time you log in.",

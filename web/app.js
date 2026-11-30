@@ -1209,6 +1209,17 @@ function setPreview(on) {
   $("preview-toggle").textContent = on ? t("profile.edit_back") : t("profile.preview");
 }
 
+// ---------- UID 搜尋 ----------
+
+function bindSearch() {
+  $("uid-search").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const n = $("uid-input").value.trim();
+    if (!/^\d{1,8}$/.test(n)) return toast(t("search.invalid"));
+    location.href = `/u/${n.padStart(8, "0")}`;
+  });
+}
+
 // ---------- 手機選單 ----------
 
 function openMenu() { $("sidebar").classList.add("open"); }
@@ -1245,6 +1256,7 @@ async function init() {
   bindUpload();
   bindReview();
   bindNotices();
+  bindSearch();
 
   $("menu-toggle").addEventListener("click", () => $("sidebar").classList.toggle("open"));
 

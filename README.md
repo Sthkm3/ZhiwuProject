@@ -28,6 +28,7 @@
 - **投稿圖片**：可以上傳你覺得適合放上小卡的圖，每天最多 5 張，可以附上出處；管理員審核通過後加入圖庫，出處會小小地寫在小卡圖片的右下角
 - **個人頁**：名稱、大頭貼、自我介紹（支援 Markdown），在自己的個人頁按「編輯」修改
 - **稱號**：管理員可以幫指定的 UID 加上顏色和稱號
+- **UID 搜尋**：在選單上方輸入 UID 按 Enter，直接打開那個人的個人頁
 - **加到主畫面**：手機上可以安裝到桌面，像 App 一樣打開
 - **語言**：繁體中文、简体中文、日本語、한국어、English
 
@@ -46,3 +47,5 @@ clone 之後要改哪裡、怎麼部署：[make.md](make.md)
 ## 技術
 
 FastAPI + SQLite，小卡用 Pillow 在伺服器端畫成 PNG；前端是不用框架的 HTML / CSS / JavaScript。整包跑在一個 Docker 容器裡，透過 Cloudflare Tunnel 對外。
+
+原始碼：[GitHub](https://github.com/Sthkm3/ZhiwuProject)、[Gitea](https://gitea.sthkm3.org/sthkm3/ZhiwuProject)

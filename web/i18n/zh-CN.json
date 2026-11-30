@@ -1,5 +1,9 @@
 {
   "lang.label": "语言",
+  "search.label": "用 UID 搜索",
+  "search.placeholder": "输入 UID",
+  "search.invalid": "请输入 1～8 位数字的 UID",
+  "oss.label": "开源链接",
   "menu": "菜单",
   "auth.heading": "登录 / 注册",
   "auth.hint": "输入邮箱接收验证码，第一次登录会自动创建账号。",
