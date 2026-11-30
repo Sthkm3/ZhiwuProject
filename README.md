@@ -4,9 +4,9 @@
 
 每天來吱一下，領一張吱咪小卡的簽到網站。
 
-**https://zhiwu-project.sthkm3.org**
+**https://zhiwu-project.sahik.dev**
 
-<img src="png/zhiwu-2026-11-22.png" alt="吱咪小卡：上方是隨機圖片，下方是名稱、UID、簽到天數與吱吱次數" width="360">
+<img src="png/zhiwu-sahik-dev.png" alt="吱咪小卡：上方是隨機圖片（右下角是出處），下方是名稱、UID、簽到天數與吱吱次數" width="360">
 
 ## 怎麼玩
 
