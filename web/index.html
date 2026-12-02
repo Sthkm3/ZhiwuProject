@@ -59,9 +59,15 @@
           <a id="upload-link" href="/upload" data-i18n="nav.upload"></a>
           <a id="review-link" href="/images" hidden></a>
           <a id="notices-link" href="/notices" hidden></a>
+          <a href="/leaderboard" data-i18n="nav.leaderboard"></a>
           <button type="button" class="link" id="logout" data-i18n="auth.logout"></button>
         </nav>
       </section>
+
+      <!-- 沒登入時的選單（登入後全服總榜在上面個人選單的登出上方） -->
+      <nav class="me-nav site-nav" id="site-nav">
+        <a href="/leaderboard" data-i18n="nav.leaderboard"></a>
+      </nav>
 
       <div class="sidebar-foot">
         <label class="lang"><span data-i18n="lang.label"></span>
@@ -187,6 +193,20 @@
       <p class="hint" id="notices-empty" data-i18n="notices.empty" hidden></p>
       <ul class="notice-list" id="notices-list"></ul>
       <button type="button" id="notices-more" data-i18n="notices.more" hidden></button>
+    </section>
+
+    <section id="view-leaderboard" hidden>
+      <h1 data-i18n="lb.heading"></h1>
+      <div class="lb-totals">
+        <div class="lb-total"><b id="lb-total-checkins">–</b><span data-i18n="lb.total_checkins"></span></div>
+        <div class="lb-total"><b id="lb-total-clicks">–</b><span data-i18n="lb.total_clicks"></span></div>
+      </div>
+      <h2 data-i18n="lb.by_days"></h2>
+      <ol class="lb-list" id="lb-days"></ol>
+      <p class="hint" id="lb-days-empty" data-i18n="lb.empty" hidden></p>
+      <h2 data-i18n="lb.by_clicks"></h2>
+      <ol class="lb-list" id="lb-clicks"></ol>
+      <p class="hint" id="lb-clicks-empty" data-i18n="lb.empty" hidden></p>
     </section>
 
     <section id="view-user" hidden>

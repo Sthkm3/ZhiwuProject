@@ -144,5 +144,14 @@
   "source.label": "出典（任意）",
   "source.placeholder": "例：x@sthkm3",
   "err.source_too_long": "出典は 40 文字までです",
-  "err.unsupported_format": "JPG・PNG・WEBP のみ対応しています（GIF は不可）"
+  "err.unsupported_format": "JPG・PNG・WEBP のみ対応しています（GIF は不可）",
+  "nav.leaderboard": "全体ランキング",
+  "lb.heading": "全体ランキング",
+  "lb.total_checkins": "合計チェックイン回数",
+  "lb.total_clicks": "合計チューチュー回数",
+  "lb.by_days": "チェックイン回数ランキング",
+  "lb.by_clicks": "チューチュー回数ランキング",
+  "lb.days": "{n} 日",
+  "lb.clicks": "{n} 回",
+  "lb.empty": "まだ誰もランクインしていません"
 }

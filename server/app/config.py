@@ -105,6 +105,9 @@ COOL_SECONDS = 10
 # 反作弊：多久檢查一次吱吱次數有沒有超過理論上限（見 anticheat.py）
 CHECK_INTERVAL = 3600
 
+# 全服總榜：每個排行榜列前幾名（leaderboard.py）
+LEADERBOARD_SIZE = 10
+
 # 管理員通知匣：同樣的通知 NOTICE_MERGE 秒內併成一則，最多留 NOTICE_KEEP 則
 NOTICE_MERGE = 3600
 NOTICE_KEEP = 500

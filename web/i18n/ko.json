@@ -144,5 +144,14 @@
   "source.label": "출처 (선택)",
   "source.placeholder": "예: x@sthkm3",
   "err.source_too_long": "출처는 40자까지예요",
-  "err.unsupported_format": "JPG, PNG, WEBP만 지원해요 (GIF 불가)"
+  "err.unsupported_format": "JPG, PNG, WEBP만 지원해요 (GIF 불가)",
+  "nav.leaderboard": "전체 랭킹",
+  "lb.heading": "전체 랭킹",
+  "lb.total_checkins": "총 출석 횟수",
+  "lb.total_clicks": "총 찍찍 횟수",
+  "lb.by_days": "출석 횟수 랭킹",
+  "lb.by_clicks": "찍찍 횟수 랭킹",
+  "lb.days": "{n}일",
+  "lb.clicks": "{n}번",
+  "lb.empty": "아직 랭킹에 오른 사람이 없어요"
 }

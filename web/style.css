@@ -157,6 +157,35 @@ button.link:disabled { color: var(--muted); }
 .notice-list li.unread { border-color: var(--accent); }
 .flag-box { width: 100%; margin-top: 12px; padding: 12px 16px; border: 1px solid var(--error); border-radius: var(--radius); }
 
+/* 全服總榜 */
+.site-nav { margin-top: 0; }
+#view-leaderboard { width: 100%; max-width: 560px; }
+#view-leaderboard h1 { font-size: 24px; margin: 0 0 8px; }
+#view-leaderboard h2 { font-size: 18px; margin: 28px 0 4px; }
+.lb-totals { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 8px; }
+.lb-total {
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: 20px 12px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  text-align: center;
+}
+.lb-total b { font-size: clamp(26px, 7vw, 40px); color: var(--accent); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; line-height: 1.1; }
+.lb-total span { font-size: 14px; color: var(--muted); }
+.lb-list { list-style: none; margin: 8px 0 16px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.lb-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.lb-row.me { border-color: var(--accent); }
+.lb-rank { flex: 0 0 2em; text-align: center; font-size: 18px; font-weight: 700; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lb-row.top1 .lb-rank { color: #ffd166; }
+.lb-row.top2 .lb-rank { color: #d9d9d9; }
+.lb-row.top3 .lb-rank { color: #e0a070; }
+.lb-avatar { width: 40px; height: 40px; flex: 0 0 auto; }
+.lb-who { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.lb-name { font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+.lb-who .uid, .lb-who .title-badge { font-size: 12px; padding: 1px 8px; margin-top: 0; }
+.lb-value { flex: 0 0 auto; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
 /* 手機：提示可以安裝到桌面 */
 .install-hint {
   width: 100%;

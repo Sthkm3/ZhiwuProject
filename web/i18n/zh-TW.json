@@ -144,5 +144,14 @@
   "source.label": "出處（選填）",
   "source.placeholder": "例如 x@sthkm3",
   "err.source_too_long": "出處最多 40 個字",
-  "err.unsupported_format": "只支援 JPG、PNG、WEBP（不收 GIF）"
+  "err.unsupported_format": "只支援 JPG、PNG、WEBP（不收 GIF）",
+  "nav.leaderboard": "全服總榜",
+  "lb.heading": "全服總榜",
+  "lb.total_checkins": "總簽到次數",
+  "lb.total_clicks": "總吱吱次數",
+  "lb.by_days": "簽到次數排行榜",
+  "lb.by_clicks": "吱吱次數排行榜",
+  "lb.days": "{n} 天",
+  "lb.clicks": "{n} 次",
+  "lb.empty": "還沒有人上榜"
 }

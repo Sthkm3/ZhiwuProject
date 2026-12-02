@@ -159,6 +159,7 @@ function renderSidebar() {
   const me = state.me;
   $("auth-box").hidden = !!me;
   $("me-box").hidden = !me;
+  $("site-nav").hidden = !!me;
   if (!me) return;
   $("me-avatar").src = me.avatar_url || DEFAULT_AVATAR;
   $("me-name").textContent = me.display_name;
@@ -785,7 +786,7 @@ function bindCheckin() {
 // ---------- 畫面切換 ----------
 
 function showView(id) {
-  for (const v of ["view-checkin", "view-user", "view-upload", "view-images", "view-notices"]) $(v).hidden = v !== id;
+  for (const v of ["view-checkin", "view-user", "view-upload", "view-images", "view-notices", "view-leaderboard"]) $(v).hidden = v !== id;
   if (id !== "view-checkin") { clearInterval(state.resetTimer); closeStage(); state.guestOn = false; }
 }
 
@@ -1075,6 +1076,57 @@ function bindNotices() {
   }));
 }
 
+// ---------- 全服總榜 ----------
+
+// 一列：名次、大頭貼、名稱與 UID、數值（unit 是 lb.days / lb.clicks）
+function lbRow(e, unit) {
+  const li = document.createElement("li");
+  li.className = "lb-row";
+  if (e.rank <= 3) li.classList.add(`top${e.rank}`);
+  if (state.me?.uid === e.uid) li.classList.add("me");
+  const rank = document.createElement("span");
+  rank.className = "lb-rank";
+  rank.textContent = e.rank;
+  const avatar = document.createElement("img");
+  avatar.className = "avatar lb-avatar";
+  avatar.alt = "";
+  avatar.width = avatar.height = 40;
+  avatar.src = e.avatar_url || DEFAULT_AVATAR;
+  const who = document.createElement("span");
+  who.className = "lb-who";
+  const name = document.createElement("a");
+  name.className = "lb-name";
+  name.href = `/u/${e.uid_str}`;
+  name.textContent = e.display_name;
+  const uid = document.createElement("span");
+  showUid(uid, e);
+  who.append(name, uid);
+  const value = document.createElement("span");
+  value.className = "lb-value";
+  value.textContent = t(unit, { n: fmtNum(e.value) });
+  li.append(rank, avatar, who, value);
+  return li;
+}
+
+function renderLbList(listId, emptyId, items, unit) {
+  $(listId).replaceChildren(...items.map((e) => lbRow(e, unit)));
+  $(emptyId).hidden = items.length > 0;
+}
+
+async function showLeaderboard() {
+  showView("view-leaderboard");
+  document.title = `${t("lb.heading")} · ${SITE_TITLE}`;
+  try {
+    const r = await api("GET", "/api/leaderboard");
+    $("lb-total-checkins").textContent = fmtNum(r.total_checkins);
+    $("lb-total-clicks").textContent = fmtNum(r.total_clicks);
+    renderLbList("lb-days", "lb-days-empty", r.by_days, "lb.days");
+    renderLbList("lb-clicks", "lb-clicks-empty", r.by_clicks, "lb.clicks");
+  } catch (e) {
+    toast(errText(e));
+  }
+}
+
 // ---------- 個人頁 ----------
 
 async function showUser(uid) {
@@ -1243,6 +1295,7 @@ async function route() {
   if (location.pathname === "/upload") return showUpload();
   if (location.pathname === "/images" || location.pathname === "/review") return showImages();
   if (location.pathname === "/notices") return showNotices();
+  if (location.pathname === "/leaderboard") return showLeaderboard();
   return showCheckin();
 }
 

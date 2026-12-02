@@ -144,5 +144,14 @@
   "source.label": "出处（选填）",
   "source.placeholder": "例如 x@sthkm3",
   "err.source_too_long": "出处最多 40 个字",
-  "err.unsupported_format": "只支持 JPG、PNG、WEBP（不收 GIF）"
+  "err.unsupported_format": "只支持 JPG、PNG、WEBP（不收 GIF）",
+  "nav.leaderboard": "全服总榜",
+  "lb.heading": "全服总榜",
+  "lb.total_checkins": "总签到次数",
+  "lb.total_clicks": "总吱吱次数",
+  "lb.by_days": "签到次数排行榜",
+  "lb.by_clicks": "吱吱次数排行榜",
+  "lb.days": "{n} 天",
+  "lb.clicks": "{n} 次",
+  "lb.empty": "还没有人上榜"
 }

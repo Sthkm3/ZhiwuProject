@@ -144,5 +144,14 @@
   "source.label": "Source (optional)",
   "source.placeholder": "e.g. x@sthkm3",
   "err.source_too_long": "Source can be up to 40 characters",
-  "err.unsupported_format": "Only JPG, PNG and WEBP are supported (no GIF)"
+  "err.unsupported_format": "Only JPG, PNG and WEBP are supported (no GIF)",
+  "nav.leaderboard": "Leaderboard",
+  "lb.heading": "Leaderboard",
+  "lb.total_checkins": "Total check-ins",
+  "lb.total_clicks": "Total squeaks",
+  "lb.by_days": "Most check-ins",
+  "lb.by_clicks": "Most squeaks",
+  "lb.days": "{n} days",
+  "lb.clicks": "{n} squeaks",
+  "lb.empty": "No one on the board yet"
 }
